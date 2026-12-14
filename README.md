@@ -17,6 +17,16 @@ PhishNet is a Flask-based web application that checks submitted URLs or text for
 - Retrieve the latest 10 scan records through the `/history` endpoint.
 - Train a separate TF-IDF + Logistic Regression example model using `train_model.py`.
 
+  
+## Screenshots
+
+### Homepage
+![PhishNet Homepage](phishnet-homepage.png)
+
+### Phishing Detection Result
+![PhishNet Detection Result](phishnet-result.png)
+
+
 ## Technology Stack
 
 - **Backend:** Python, Flask
