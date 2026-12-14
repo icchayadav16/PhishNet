@@ -52,7 +52,7 @@ The PHP files are included in the source archive but are not called by the curre
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/PhishNet.git
+git clone git clone https://github.com/icchayadav16/PhishNet.git
 cd PhishNet
 ```
 
