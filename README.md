@@ -23,9 +23,6 @@ PhishNet is a Flask-based web application that checks submitted URLs or text for
 ### Homepage
 ![PhishNet Homepage](phishnet-homepage.png)
 
-### Phishing Detection Result
-![PhishNet Detection Result](phishnet-result.png)
-
 
 ## Technology Stack
 
